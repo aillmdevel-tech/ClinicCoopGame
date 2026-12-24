@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Fold
+  m_Shader: {fileID: 4800000, guid: 299844b8c30247ed8b3fe077c7e5caec, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 6a85505929994f4d845c0b418c402e55, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Contrast: 1.04
+    - _Dither: 0.11
+    - _Facets: 0.12
+    - _Grid: 128
+    - _Levels: 26
+    - _Linen: 0.9
+    - _PaletteMix: 0.8
+    - _PixelAmount: 0
+    - _Prefilter: 0.6
+    - _Saturation: 0.88
+    - _ShadeMix: 0.25
+    - _ShadeSteps: 10
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadowTone: {r: 0.83, g: 0.93, b: 0.96, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
